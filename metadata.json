@@ -1,0 +1,7 @@
+{
+  "name": "Mandala Music Visualizer",
+  "description": "A kaleidoscope/mandala style audio visualizer that reacts to music rhythm.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
